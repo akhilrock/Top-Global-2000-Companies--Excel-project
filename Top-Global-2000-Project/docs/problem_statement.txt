@@ -1,0 +1,2 @@
+Top Global 2000 Largest Companies 2024 Dataset - Problem Statement
+Includes cleaning, converting monetary strings to numeric, identifying missing data, computing market share, asset-to-sales ratio, profit margin, and building an interactive dashboard.
